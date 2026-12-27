@@ -469,7 +469,7 @@ function startRun(lineIdx) {
   const sx = 6;
   bike.a.x = sx - WB * 0.5; bike.a.y = t.yAt(sx - WB * 0.5) - WR - 0.02;
   bike.b.x = sx + WB * 0.5; bike.b.y = t.yAt(sx + WB * 0.5) - WR - 0.02;
-  bike.a.vx = bike.a.vy = bike.b.vx = bike.b.vy = 0;
+  bike.a.vx = bike.b.vx = 3.2; bike.a.vy = bike.b.vy = 0;   // rolling start off the platform
   bike.a.on = bike.b.on = true;
   bike.air = 0; bike.rot = 0; bike.alive = true; bike.wheelSpin = 0;
   rag.active = false;
